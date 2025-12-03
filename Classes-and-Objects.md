@@ -7,6 +7,7 @@ An Object is the actual entity that is made from an instance of a class.
 
 
 Example: 
+
 class Student 
 {
  public:
