@@ -8,6 +8,9 @@ An Object is the actual entity that is made from an instance of a class.
 
 Example: 
 
+#include <iostream>
+using namespace std;
+
 class Student 
 {
  public:
