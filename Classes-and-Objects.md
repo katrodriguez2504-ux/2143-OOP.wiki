@@ -6,8 +6,9 @@ A Class is the blueprint for creating objects. It encapsulates data a functions 
 An Object is the actual entity that is made from an instance of a class.
 
 
-Example: 
+## Example (C++)
 
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -26,7 +27,7 @@ class Student
 int main() 
 {
     // create an object of Student
-    Student s1;          //object
+    Student s1;
     s1.name = "Katherine";
     s1.id = 2504;
 }
