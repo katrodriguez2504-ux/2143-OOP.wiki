@@ -19,7 +19,7 @@ A method can:
 
 2. **Static Methods**  
    - Belong to the class, not objects  
-   - Declared using `static`  
+   - Declared using static
    - Cannot access non-static variables  
 
 3. **Getters and Setters**  
