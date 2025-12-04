@@ -3,12 +3,6 @@
 Public, Private, and Protected control which parts of code can access class members.  
 They enforce security, structure, and information hiding within OOP.
 
-There are three main access modifiers:
-
-- public
-- private
-- protected
-
 ---
 
 # public
