@@ -15,6 +15,7 @@ Cohesion measures how closely related the responsibilities of a single class are
   - Class tries to do too many unrelated things  
 
 ---
+# Coupling
 
 - Low Coupling = good
   - Classes depend on each other minimally.
