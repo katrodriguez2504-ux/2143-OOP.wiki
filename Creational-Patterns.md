@@ -54,7 +54,7 @@ This is used when:
 
 ---
 
-#4. Prototype Pattern
+# 4. Prototype Pattern
 
 Creates new objects by copying existing ones instead of instantiating new ones from scratch.
 
